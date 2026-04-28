@@ -2,7 +2,7 @@
 
 > **Author:** Nitin Panwar &nbsp;|&nbsp; B.Tech  
 > **Tools:** Python · Pandas · Matplotlib · Seaborn · NumPy  
-> **GitHub:** https://github.com/Nitin02-10-2000](https://github.com/Nitin02-10-2000)
+> **GitHub:** [github.com/Nitin02-10-2000](https://github.com/Nitin02-10-2000)
 
 ---
 
