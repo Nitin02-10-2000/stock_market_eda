@@ -91,7 +91,7 @@ stock_market_eda/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/narang-arch/stock_market_eda.git
+git clone https://github.com/Nitin02-10-2000/stock_market_eda.git
 cd stock_market_eda
 
 # 2. Install dependencies
@@ -123,9 +123,9 @@ python stock_eda.py
 
 ## 📬 Connect
 
-- 📧 narangruhani51@gmail.com  
-- 💼 [LinkedIn](https://linkedin.com/in/ruhani-narang-7573b4338/)  
-- 🐙 [GitHub](https://github.com/narang-arch)
+- 📧 panwarnitin052@gmail.com  
+- 💼 [LinkedIn](https://www.linkedin.com/in/nitin-panwar-482668205/)  
+- 🐙 [GitHub](https://github.com/Nitin02-10-2000)
 
 ---
 
