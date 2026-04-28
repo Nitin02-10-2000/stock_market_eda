@@ -1,7 +1,7 @@
 📈 Stock Market Exploratory Data Analysis
-Author: Ruhani Narang  |  B.Sc. Economics, Doon University
+Author: Nitin Panwar  |  B.Tech
 Tools: Python · Pandas · Matplotlib · Seaborn · NumPy
-GitHub: github.com/narang-arch
+GitHub: https://github.com/Nitin02-10-2000
 
 📌 Project Overview
 This project performs an in-depth Exploratory Data Analysis (EDA) on historical stock market data for 10 major Indian stocks over a 5-year period (2019–2023). The goal is to uncover market trends, measure risk and return, identify inter-stock correlations, and generate actionable investment insights using Python.
@@ -57,7 +57,7 @@ stock_market_eda/
 └── README.md                     # Project documentation
 ▶️ How to Run
 # 1. Clone the repository
-git clone https://github.com/narang-arch/stock_market_eda.git
+git clone https://github.com/Nitin02-10-2000/stock_market_eda.git
 cd stock_market_eda
 
 # 2. Install dependencies
@@ -77,7 +77,7 @@ NumPy	Numerical computations
 Matplotlib	Custom visualisations
 Seaborn	Statistical plots & heatmaps
 📬 Connect
-📧 narangruhani51@gmail.com
+📧 panwarnitin052@gmail.com
 💼 LinkedIn
 🐙 GitHub
 This project was built as part of my data analytics portfolio. Feel free to fork, star ⭐, or reach out!
