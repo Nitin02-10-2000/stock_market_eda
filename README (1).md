@@ -1,8 +1,8 @@
 # 📈 Stock Market Exploratory Data Analysis
 
-> **Author:** Ruhani Narang &nbsp;|&nbsp; B.Sc. Economics, Doon University  
+> **Author:** Nitin Panwar &nbsp;|&nbsp; B.Tech  
 > **Tools:** Python · Pandas · Matplotlib · Seaborn · NumPy  
-> **GitHub:** [github.com/narang-arch](https://github.com/narang-arch)
+> **GitHub:** https://github.com/Nitin02-10-2000](https://github.com/Nitin02-10-2000)
 
 ---
 
